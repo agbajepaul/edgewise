@@ -1,7 +1,20 @@
 {
- "lastUpdated": "2026-11-27",
- "briefing": "1 new item today. Top signal: “Dual-Branch Graph Neural Network Recognizes River Network Patterns With 93 Percent Accuracy - Bioengineer.org” (3/10, Applications).",
+ "lastUpdated": "2026-11-28",
+ "briefing": "1 new item today. Top signal: “Hybrid Graph Neural Network Detects Clinical Monitoring Anomalies in Feasibility Study - Bioengineer.org” (3/10, Applications).",
  "stories": [
+  {
+   "id": "3f86ad485b2b",
+   "title": "Hybrid Graph Neural Network Detects Clinical Monitoring Anomalies in Feasibility Study - Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEN0N1BPZ1VDanBURlozVU5OWmJLTjRYMjJKVFJHeDg0NUhxRFhTRlRiZzJDa19oR2kwVGtUZjJKMC1MTlVjTUVXMkw3YjhMNWN3VEwxQURqNWpvbnZYa0JLU1ZSd0NRSDZiajFJVXlsRzhVamdGUkEzb1FPSkVVQXAxZFJ3NjhENWNmN1hNWU1uMXR1eUpqQ0xkVHF3S290dVFSMlZBTzdkSXl6Q1dYSw?oc=5",
+   "source": "Bioengineer.org",
+   "authors": "",
+   "published": "2026-11-28",
+   "category": "Applications",
+   "heat": 3,
+   "summary": "Hybrid Graph Neural Network Detects Clinical Monitoring Anomalies in Feasibility Study Bioengineer.org",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "8ccbd720fc61",
    "title": "Dual-Branch Graph Neural Network Recognizes River Network Patterns With 93 Percent Accuracy - Bioengineer.org",
@@ -9780,6 +9793,7 @@
   "53fe969fa9f3",
   "1967c2a35a28",
   "9e0f6ba632d8",
-  "8ccbd720fc61"
+  "8ccbd720fc61",
+  "3f86ad485b2b"
  ]
 }

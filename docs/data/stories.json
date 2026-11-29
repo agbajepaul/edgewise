@@ -1,7 +1,20 @@
 {
- "lastUpdated": "2026-11-28",
- "briefing": "1 new item today. Top signal: “Hybrid Graph Neural Network Detects Clinical Monitoring Anomalies in Feasibility Study - Bioengineer.org” (3/10, Applications).",
+ "lastUpdated": "2026-11-29",
+ "briefing": "1 new item today. Top signal: “Graph Neural Network Workflow Identifies Novel Candidate Inhibitors of BRD4 - Bioengineer.org” (3/10, Applications).",
  "stories": [
+  {
+   "id": "22900f5c3c66",
+   "title": "Graph Neural Network Workflow Identifies Novel Candidate Inhibitors of BRD4 - Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEoyY0xxTWlveDNPalZZbVRtZE1RcXotd2JyaUl6d21mU0tPNTZ5UWNEdHJLTzk5cFI2TTZHTHZCc29oMF85dDR3ZTlGc0QzVVFJS24xM1dOaVZ6WEU4TElfbEx3bnVWVC03QUVZdFVFMFowc2FubWRCbklkQzlTMEJaRWVFY2JPdW96ZGFwS2VFSExFWTZLRWg0ODBsSHpweUE?oc=5",
+   "source": "Bioengineer.org",
+   "authors": "",
+   "published": "2026-11-29",
+   "category": "Applications",
+   "heat": 3,
+   "summary": "Graph Neural Network Workflow Identifies Novel Candidate Inhibitors of BRD4 Bioengineer.org",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "3f86ad485b2b",
    "title": "Hybrid Graph Neural Network Detects Clinical Monitoring Anomalies in Feasibility Study - Bioengineer.org",
@@ -9794,6 +9807,7 @@
   "1967c2a35a28",
   "9e0f6ba632d8",
   "8ccbd720fc61",
-  "3f86ad485b2b"
+  "3f86ad485b2b",
+  "22900f5c3c66"
  ]
 }

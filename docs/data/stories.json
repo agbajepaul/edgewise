@@ -1,7 +1,20 @@
 {
- "lastUpdated": "2026-12-19",
- "briefing": "No new items today. Below are the latest from previous days.",
+ "lastUpdated": "2026-12-20",
+ "briefing": "1 new item today. Top signal: “Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows - Nature” (3/10, Applications).",
  "stories": [
+  {
+   "id": "e9dcb597afca",
+   "title": "Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows - Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10MnFXOTkwX3p3RHBBWTh3el83NnNLZWpOcFZjRE5vY0FKbzhKMmtKSUE1V2ZYazJrdnI1LU1Ncl91bWNIWkcwb0tQd3Rxdkcwa0wwZm1MUEpPYm43QW44?oc=5",
+   "source": "Nature",
+   "authors": "",
+   "published": "2026-12-20",
+   "category": "Applications",
+   "heat": 3,
+   "summary": "Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows Nature",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "a2dcf29e0782",
    "title": "GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck",
@@ -14638,6 +14651,7 @@
   "8de7eb4d93f7",
   "67c285b6ef3e",
   "4fa249e4a765",
-  "30ac74a0e831"
+  "30ac74a0e831",
+  "e9dcb597afca"
  ]
 }

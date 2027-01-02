@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2027-01-01",
- "briefing": "14 new items today. Top signal: “TETHER: Robust Watermarking for Diffusion Models via Latent Synchronization and Content Binding” (8/10, Attacks on graph models). Busiest topic: Benchmarks & datasets (3).",
+ "lastUpdated": "2027-01-02",
+ "briefing": "1 new item today. Top signal: “Plant Disease Detection Using Deep Learning: ResNet50, Persistent Homology, GNNs & the Lab-to-Field Gap - GitHub” (4/10, Applications).",
  "stories": [
   {
    "id": "e78a0407e7d7",
@@ -298,6 +298,19 @@
    "category": "Benchmarks & datasets",
    "heat": 4,
    "summary": "Neural operators have emerged as a powerful data-driven paradigm for solving partial differential equations (PDEs), while their accuracy and scalability are still limited, particularly on irregular domains where fluid flows exhibit rich multiscale structures. In this work, we introduce the Multiscale Neural Operator (MNO), a new architecture for computational fluid dynamics (CFD) on 3D unstructured point clouds. MNO ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "0190ade41e0b",
+   "title": "Plant Disease Detection Using Deep Learning: ResNet50, Persistent Homology, GNNs & the Lab-to-Field Gap - GitHub",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFlGaDF5bEFUaWcwRlpUUF8zdVItOEU4YXlvWGRDMk12TG90TE9QMF83NVdCajdsZGdfSklnU1doV3AySmxsZnRUVmhlMkJrNXFBOTNad3NZNEw0enVxQ2FDeWt0YmRlRllYV2NLVmwzS3BUN1drWVhrRmxLVFdrVmNaTjdEY2d2QzFKZA?oc=5",
+   "source": "GitHub",
+   "authors": "",
+   "published": "2026-12-31",
+   "category": "Applications",
+   "heat": 4,
+   "summary": "Plant Disease Detection Using Deep Learning: ResNet50, Persistent Homology, GNNs & the Lab-to-Field Gap GitHub",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -17578,6 +17591,7 @@
   "43d34c9c6a9b",
   "c436a756bb72",
   "30b470b913d8",
-  "262e60f9eb05"
+  "262e60f9eb05",
+  "0190ade41e0b"
  ]
 }
